@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">StoryBook</string>
+
+
+    <string name="splash_title">Kids Storybook</string>
+
+    <!-- Story Titles & Authors -->
+    <string name="story1_title">The Little Star</string>
+    <string name="story1_author">By A. Storyteller</string>
+    <string name="story1_text">Once upon a time... (put a full child-friendly story here)</string>
+
+    <string name="story2_title">The Brave Turtle</string>
+    <string name="story2_author">By B. Storyteller</string>
+    <string name="story2_text">The brave turtle went on an adventure...</string>
+
+
+</resources>
